@@ -86,6 +86,7 @@ Thumbs.db
 
 # project junk
 PowerSupply-backups/
-\#auto_saved_files#/
 fp-info-cache
 *.lck
+
+[#]auto_saved_files#
